@@ -1,0 +1,77 @@
+{
+  "title": "Tevbe Suresinde Neden Besmele Yok? Kayıp Besmele Kur'an'da Nerede?",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "-6%",
+  "pitch": "-4Hz",
+  "thumbnail": {"top": "114 SURE • 113 BESMELE", "big": "KAYIP BESMELE", "box": "NEREDE?"},
+  "segments": [
+    {
+      "text": "Kur'an-ı Kerim'de yüz on dört sure var. Bunların yüz on üçü, aynı cümleyle başlar: Bismillahirrahmanirrahim.",
+      "visual": {"type": "besmele", "caption": "114 surenin 113'ü bu cümleyle başlar"}
+    },
+    {
+      "text": "Ama bir sure, bu kapıyı açmadan başlar.",
+      "visual": {"type": "keyword", "word": "BİR SURE HARİÇ", "sub": ""}
+    },
+    {
+      "text": "Dokuzuncu sure: Tevbe. Besmelesiz başlayan tek sure. Peki neden? Bu bir unutma mı, bir yazım hatası mı, yoksa bilinçli bir mesaj mı?",
+      "visual": {"type": "title", "top": "9. SURE", "big": "TEVBE", "box": "BESMELESİZ"}
+    },
+    {
+      "text": "Ve daha ilginci: Bu kayıp Besmele, Kur'an'ın başka bir yerinde saklı olabilir mi?",
+      "visual": {"type": "keyword", "word": "KAYIP BESMELE", "sub": "Kur'an'ın başka bir yerinde mi?"}
+    },
+    {
+      "text": "Önce surenin nasıl başladığına bakalım. Tevbe suresinin ilk ayeti şöyle der: Allah'tan ve Resulünden, kendileriyle antlaşma yaptığınız müşriklere yönelik bir berâet, yani ilişkiyi kesme ilanıdır.",
+      "visual": {"type": "quote", "text": "Allah'tan ve Resûlünden, kendileriyle antlaşma yaptığınız müşriklere yönelik bir berâettir (ilişkiyi kesme ilanıdır).", "ref": "Tevbe Suresi, 1. Ayet (meal)"}
+    },
+    {
+      "text": "Sure, antlaşmalarını defalarca bozan bir topluluğa karşı yapılmış bir ilanla açılır. Bu yüzden surenin bir diğer adı da Berâe suresidir.",
+      "visual": {"type": "keyword", "word": "BERÂE", "sub": "Tevbe suresinin diğer adı"}
+    },
+    {
+      "text": "Hazreti Ali'ye nispet edilen bir açıklamaya göre, Besmele bir emandır. Yani güvence ve merhamet sözüdür. Tevbe suresi ise güvencenin kaldırıldığı bir ilanla başlar. Merhamet sözü ile ilişkiyi kesme ilanı, aynı cümlede buluşmaz.",
+      "visual": {"type": "keyword", "word": "BESMELE = EMAN", "sub": "Hz. Ali'ye nispet edilen görüş"}
+    },
+    {
+      "text": "Bir başka rivayette ise İbn Abbas bu soruyu Hazreti Osman'a sorar. Hazreti Osman, Enfal ile Tevbe surelerinin konularının birbirine çok benzediğini, Peygamberimizin de bu konuda bir açıklama yapmadan vefat ettiğini söyler. Bu yüzden iki sureyi yan yana koyup aralarına Besmele yazmadıklarını anlatır. Ancak bazı alimler, bu rivayetin senedini zayıf bulmuştur.",
+      "visual": {"type": "quote", "text": "Enfal ile Tevbe'nin konuları birbirine benziyordu… Bu yüzden ikisini yan yana koyduk ve aralarına Besmele yazmadık.", "ref": "Hz. Osman'dan rivayet (Tirmizî) • senedi tartışmalı"}
+    },
+    {
+      "text": "Alimlerin çoğunluğuna göre ise Besmelelerin yeri vahye dayanır. Tevbe suresi Besmelesiz indirildi ve Peygamberimiz tarafından da öyle okundu. Yani bu bir eksiklik değil; bilinçli bir sessizliktir.",
+      "visual": {"type": "keyword", "word": "BİLİNÇLİ BİR SESSİZLİK", "sub": "Eksiklik değil"}
+    },
+    {
+      "text": "Şimdi işin en ilginç kısmına gelelim. Besmele ile başlayan sure sayısı yüz on üç. Ama Kur'an'da Besmele toplam kaç kez geçiyor?",
+      "visual": {"type": "number", "value": "113", "label": "Besmele ile başlayan sure"}
+    },
+    {
+      "text": "Cevap: tam yüz on dört.",
+      "visual": {"type": "number", "value": "114", "from": 113, "label": "Kur'an'daki toplam Besmele"}
+    },
+    {
+      "text": "Çünkü Neml suresinin otuzuncu ayetinde, Hazreti Süleyman'ın Sebe melikesine gönderdiği mektup anlatılır: Bu mektup Süleyman'dandır ve şöyledir: Rahmân ve Rahîm olan Allah'ın adıyla.",
+      "visual": {"type": "quote", "text": "O, Süleyman'dandır ve o, \"Rahmân ve Rahîm olan Allah'ın adıyla\" (başlamaktadır).", "ref": "Neml Suresi, 30. Ayet (meal)"}
+    },
+    {
+      "text": "Bir surenin başında yer almayan Besmele, bir peygamberin mektubunda karşımıza çıkar. Böylece yüz on dört surelik Kur'an'da, yüz on dört Besmele bulunur. Pek çok alimin dikkat çektiği güzel bir incelik.",
+      "visual": {"type": "besmele", "caption": "114 sure • 114 Besmele"}
+    },
+    {
+      "text": "Ve son bir ayrıntı. Besmelesiz başlayan bu sure, nasıl bitiyor? Tevbe suresinin sondan bir önceki ayetinde, Peygamberimiz şöyle anlatılır: Müminlere karşı çok şefkatli, çok merhametlidir.",
+      "visual": {"type": "quote", "text": "…müminlere karşı çok şefkatli, çok merhametlidir.", "ref": "Tevbe Suresi, 128. Ayet (meal)"}
+    },
+    {
+      "text": "Ayette merhametli diye çevrilen kelime, Besmele'deki kelimenin ta kendisidir: Rahîm.",
+      "visual": {"type": "keyword", "word": "RAHÎM", "sub": "Besmele'deki kelimenin ta kendisi"}
+    },
+    {
+      "text": "Sert bir uyarıyla başlayan sure, merhametle biter. Üstelik adı da Tevbe'dir. Yani kapı kapanmış gibi görünse bile, dönüş yolu her zaman açıktır.",
+      "visual": {"type": "title", "top": "UYARIYLA BAŞLAR", "big": "MERHAMETLE", "box": "BİTER"}
+    },
+    {
+      "text": "Kur'an'daki bu tür incelikleri merak ediyorsan, kanala abone olmayı unutma. Bir sonraki videoda görüşmek üzere. Allah'a emanet ol.",
+      "visual": {"type": "end", "text": "ABONE OL", "sub": "Kur'an'daki incelikler için"}
+    }
+  ]
+}
